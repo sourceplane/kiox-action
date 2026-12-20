@@ -1,5 +1,11 @@
 # kiox-action
 
+<!-- orunbase:about:start -->
+> **From [Sourceplane](https://sourceplane.ai)**, the team behind [Orunbase](https://orunbase.com), the foundation for your software factory, and [orun](https://orun.dev/), platform discipline as code: standards, guardrails and pipelines written down as intent so coding agents work within them.
+>
+> [Orunbase baselines](https://orunbase.com/baselines/) · [orun on GitHub](https://github.com/sourceplane/orun)
+<!-- orunbase:about:end -->
+
 GitHub Action for [kiox](https://github.com/sourceplane/kiox) — the OCI-native provider runtime.
 
 Installs `kiox`, optionally initializes a workspace, adds providers, and runs commands through the current workspace-first kiox execution model.
